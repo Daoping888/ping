@@ -1,7 +1,7 @@
 {
   "urls": [
     {
-      "url": "https://dl.kstore.dev/download/8618/XC/LF.json",
+      "url": "https://gh-proxy.org/https://github.com/Daoping888/TVBox/blob/main/XC.json",
       "name": "❤小翠专线"
     },
     {
