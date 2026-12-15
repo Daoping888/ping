@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/e.xml"
+#EXTM3U x-tvg-url="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/e.xml"123
 #EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/CCTV1.png" group-title="🇨🇳央视频道",CCTV1
 http://ott.mobaibox.com/PLTV/3/224/3221227725/index.m3u8
 #EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/CCTV1.png" group-title="🇨🇳央视频道",CCTV1
@@ -247,7 +247,7 @@ http://ott.mobaibox.com/PLTV/3/224/3221228315/index.m3u8
 http://ott.mobaibox.com/PLTV/4/224/3221227517/index.m3u8
 #EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/山东卫视.png" group-title="🇨🇳卫视频道",山东卫视
 http://ott.mobaibox.com/PLTV/4/224/3221227310/index.m3u8
-#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/山东教育卫视.png" group-title="🇨🇳卫视频道",山东教育卫视
+#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/山东教育.png" group-title="🇨🇳卫视频道",山东教育卫视
 http://ott.mobaibox.com/PLTV/3/224/3221228998/index.m3u8
 #EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/四川卫视.png" group-title="🇨🇳卫视频道",四川卫视
 http://ott.mobaibox.com/PLTV/3/224/3221228171/index.m3u8
@@ -385,7 +385,7 @@ http://ott.mobaibox.com/PLTV/4/224/3221227213/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221229012/index.m3u8
 #EXTINF:-1 tvg-name="南京教科" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/南京教科.png" group-title="🇨🇳本地频道",南京教科
 http://ott.mobaibox.com/PLTV/4/224/3221227194/index.m3u8
-#EXTINF:-1 tvg-name="南京十八生活" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/南京十八生活.png" group-title="🇨🇳本地频道",南京十八生活
+#EXTINF:-1 tvg-name="南京十八·生活" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/南京十八·生活.png" group-title="🇨🇳本地频道",南京十八·生活
 http://ott.mobaibox.com/PLTV/4/224/3221227178/index.m3u8
 #EXTINF:-1 tvg-name="南京十八·生活" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/南京十八·生活.png" group-title="🇨🇳本地频道",南京十八·生活
 http://ott.mobaibox.com/PLTV/3/224/3221227178/index.m3u8
@@ -433,6 +433,8 @@ http://ott.mobaibox.com/PLTV/4/224/3221227946/index.m3u8
 http://ott.mobaibox.com/PLTV/4/224/3221227984/index.m3u8
 #EXTINF:-1 tvg-name="江苏故事广播" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/江苏故事广播.png" group-title="🔉本地广播",江苏故事广播
 http://ott.mobaibox.com/PLTV/4/224/3221227990/index.m3u8
+#EXTINF:-1 tvg-name="南京新闻广播" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/南京新闻广播.png" group-title="🔉本地广播",南京新闻广播
+https://radio.0472.org/?id=422
 #EXTINF:-1 tvg-name="4K修复" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/4K修复.png" group-title="🇨🇳超高清",4K修复
 http://ott.mobaibox.com/PLTV/3/224/3221228141/index.m3u8
 #EXTINF:-1 tvg-name="4K修复" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/4K修复.png" group-title="🇨🇳超高清",4K修复
