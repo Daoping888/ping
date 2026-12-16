@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/e.xml"123
+#EXTM3U x-tvg-url="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/e.xml"
 #EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/CCTV1.png" group-title="🇨🇳央视频道",CCTV1
 http://ott.mobaibox.com/PLTV/3/224/3221227725/index.m3u8
 #EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/CCTV1.png" group-title="🇨🇳央视频道",CCTV1
@@ -491,6 +491,7 @@ http://ott.mobaibox.com/PLTV/4/224/3221228817/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228956/index.m3u8
 #EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/山东卫视.png" group-title="🇨🇳超高清",山东卫视
 http://ott.mobaibox.com/PLTV/3/224/3221228880/index.m3u8
+
 #EXTINF:-1 tvg-name="无锡都市资讯" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/无锡都市资讯.png" group-title="🇨🇳省内频道",无锡都市资讯
 http://ott.mobaibox.com/PLTV/3/224/3221228914/index.m3u8
 #EXTINF:-1 tvg-name="无锡都市资讯" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/无锡都市资讯.png" group-title="🇨🇳省内频道",无锡都市资讯
@@ -585,17 +586,17 @@ http://ott.mobaibox.com/PLTV/3/224/3221229058/index.m3u8
 http://ott.mobaibox.com/PLTV/4/224/3221227325/index.m3u8
 #EXTINF:-1 tvg-name="镇江教育民生" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/镇江教育民生.png" group-title="🇨🇳省内频道",镇江教育民生
 http://ott.mobaibox.com/PLTV/3/224/3221227325/index.m3u8
-#EXTINF:-1 tvg-name="泰州1" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/泰州1.png" group-title="🇨🇳省内频道",泰州1
+#EXTINF:-1 tvg-name="泰州1" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/泰州一套.png" group-title="🇨🇳省内频道",泰州1
 http://ott.mobaibox.com/PLTV/3/224/3221228973/index.m3u8
-#EXTINF:-1 tvg-name="泰州1" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/泰州1.png" group-title="🇨🇳省内频道",泰州1
+#EXTINF:-1 tvg-name="泰州1" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/泰州一套.png" group-title="🇨🇳省内频道",泰州1
 http://ott.mobaibox.com/PLTV/4/224/3221228209/index.m3u8
-#EXTINF:-1 tvg-name="泰州2" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/泰州2.png" group-title="🇨🇳省内频道",泰州2
+#EXTINF:-1 tvg-name="泰州2" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/泰州二套.png" group-title="🇨🇳省内频道",泰州2
 http://ott.mobaibox.com/PLTV/4/224/3221228212/index.m3u8
-#EXTINF:-1 tvg-name="泰州3" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/泰州3.png" group-title="🇨🇳省内频道",泰州3
+#EXTINF:-1 tvg-name="泰州3" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/泰州三套.png" group-title="🇨🇳省内频道",泰州3
 http://ott.mobaibox.com/PLTV/3/224/3221229002/index.m3u8
-#EXTINF:-1 tvg-name="泰州3" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/泰州3.png" group-title="🇨🇳省内频道",泰州3
+#EXTINF:-1 tvg-name="泰州3" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/泰州三套.png" group-title="🇨🇳省内频道",泰州3
 http://ott.mobaibox.com/PLTV/4/224/3221228100/index.m3u8
-#EXTINF:-1 tvg-name="泰州3" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/泰州3.png" group-title="🇨🇳省内频道",泰州3
+#EXTINF:-1 tvg-name="泰州3" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/泰州三套.png" group-title="🇨🇳省内频道",泰州3
 http://ott.mobaibox.com/PLTV/3/224/3221228976/index.m3u8
 #EXTINF:-1 tvg-name="宿迁综合" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/宿迁综合.png" group-title="🇨🇳省内频道",宿迁综合
 http://ott.mobaibox.com/PLTV/3/224/3221229008/index.m3u8
@@ -676,13 +677,15 @@ http://ott.mobaibox.com/PLTV/3/224/3221227739/index.m3u8
 #EXTINF:-1 tvg-name="东海文娱" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/东海文娱.png" group-title="🇨🇳省内频道",东海文娱
 http://ott.mobaibox.com/PLTV/4/224/3221227739/index.m3u8
 #EXTINF:-1 tvg-name="沛县新闻综合" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/沛县新闻综合.png" group-title="🇨🇳省内频道",沛县新闻综合
+http://ott.mobaibox.com/PLTV/4/224/3221227678/index.m3u8
+#EXTINF:-1 tvg-name="沛县新闻综合" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/沛县新闻综合.png" group-title="🇨🇳省内频道",沛县新闻综合
 http://ott.mobaibox.com/PLTV/3/224/3221229014/index.m3u8
 #EXTINF:-1 tvg-name="沛县新闻综合" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/沛县新闻综合.png" group-title="🇨🇳省内频道",沛县新闻综合
 http://ott.mobaibox.com/PLTV/4/224/3221227678/index.m3u8
 #EXTINF:-1 tvg-name="沛县经济生活" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/沛县经济生活.png" group-title="🇨🇳省内频道",沛县经济生活
-http://ott.mobaibox.com/PLTV/3/224/3221229079/index.m3u8
-#EXTINF:-1 tvg-name="沛县经济生活" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/沛县经济生活.png" group-title="🇨🇳省内频道",沛县经济生活
 http://ott.mobaibox.com/PLTV/4/224/3221227611/index.m3u8
+#EXTINF:-1 tvg-name="沛县经济生活" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/沛县经济生活.png" group-title="🇨🇳省内频道",沛县经济生活
+http://ott.mobaibox.com/PLTV/3/224/3221229079/index.m3u8
 #EXTINF:-1 tvg-name="沛县文艺影视" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/沛县文艺影视.png" group-title="🇨🇳省内频道",沛县文艺影视
 http://ott.mobaibox.com/PLTV/3/224/3221227681/index.m3u8
 #EXTINF:-1 tvg-name="沛县文艺影视" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/沛县文艺影视.png" group-title="🇨🇳省内频道",沛县文艺影视
@@ -709,6 +712,7 @@ http://ott.mobaibox.com/PLTV/4/224/3221228055/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228249/index.m3u8
 #EXTINF:-1 tvg-name="铜山3" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/铜山3.png" group-title="🇨🇳省内频道",铜山3
 http://ott.mobaibox.com/PLTV/4/224/3221228249/index.m3u8
+
 #EXTINF:-1 tvg-name="CETV早期教育" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/CETV早期教育.png" group-title="🇨🇳教育频道",CETV早期教育
 http://ott.mobaibox.com/PLTV/3/224/3221228692/index.m3u8
 #EXTINF:-1 tvg-name="CETV早期教育" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/CETV早期教育.png" group-title="🇨🇳教育频道",CETV早期教育
