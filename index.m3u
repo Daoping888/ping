@@ -802,18 +802,7 @@ http://ott.mobaibox.com/PLTV/4/224/3221227475/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227612/index.m3u8
 #EXTINF:-1 tvg-name="NEWTV中国功夫" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/NEWTV中国功夫.png" group-title="🏷分门别类",NEWTV中国功夫
 http://ott.mobaibox.com/PLTV/4/224/3221227530/index.m3u8
-#EXTINF:-1 tvg-name="金牌综艺" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/金牌综艺.png" group-title="🏷分门别类",金牌综艺
-http://ott.mobaibox.com/PLTV/3/224/3221228717/index.m3u8
-#EXTINF:-1 tvg-name="金牌综艺" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/金牌综艺.png" group-title="🏷分门别类",金牌综艺
-http://ott.mobaibox.com/PLTV/4/224/3221228717/index.m3u8
-#EXTINF:-1 tvg-name="军旅剧场" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/军旅剧场.png" group-title="🏷分门别类",军旅剧场
-http://ott.mobaibox.com/PLTV/4/224/3221228693/index.m3u8
-#EXTINF:-1 tvg-name="热门综艺" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/热门综艺.png" group-title="🏷分门别类",热门综艺
-http://ott.mobaibox.com/PLTV/3/224/3221228591/index.m3u8
-#EXTINF:-1 tvg-name="探索纪录" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/探索纪录.png" group-title="🏷分门别类",探索纪录
-http://ott.mobaibox.com/PLTV/3/224/3221228588/index.m3u8
-#EXTINF:-1 tvg-name="探索纪录" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/探索纪录.png" group-title="🏷分门别类",探索纪录
-http://ott.mobaibox.com/PLTV/4/224/3221228588/index.m3u8
+
 #EXTINF:-1 tvg-name="睛彩广场舞" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/睛彩广场舞.png" group-title="🏷分门别类",睛彩广场舞
 http://ott.mobaibox.com/PLTV/3/224/3221228231/index.m3u8
 #EXTINF:-1 tvg-name="睛彩广场舞" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/睛彩广场舞.png" group-title="🏷分门别类",睛彩广场舞
@@ -906,6 +895,10 @@ http://ott.mobaibox.com/PLTV/3/224/3221228592/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228695/index.m3u8
 #EXTINF:-1 tvg-name="科幻世界" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/科幻世界.png" group-title="🇨🇳其他频道",科幻世界
 http://ott.mobaibox.com/PLTV/3/224/3221228740/index.m3u8
+#EXTINF:-1 tvg-name="探索纪录" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/探索纪录.png" group-title="🏷分门别类",探索纪录
+http://ott.mobaibox.com/PLTV/3/224/3221228588/index.m3u8
+#EXTINF:-1 tvg-name="探索纪录" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/探索纪录.png" group-title="🏷分门别类",探索纪录
+http://ott.mobaibox.com/PLTV/4/224/3221228588/index.m3u8
 #EXTINF:-1 tvg-name="纪录片" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/纪录片.png" group-title="🇨🇳其他频道",纪录片
 http://ott.mobaibox.com/PLTV/4/224/3221228723/index.m3u8
 #EXTINF:-1 tvg-name="纪录片" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/纪录片.png" group-title="🇨🇳其他频道",纪录片
@@ -938,6 +931,14 @@ http://ott.mobaibox.com/PLTV/4/224/3221228706/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228673/index.m3u8
 #EXTINF:-1 tvg-name="梨园荟萃" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/梨园荟萃.png" group-title="🇨🇳其他频道",梨园荟萃
 http://ott.mobaibox.com/PLTV/4/224/3221228673/index.m3u8
+#EXTINF:-1 tvg-name="相声联欢" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/相声联欢.png" group-title="🏷分门别类",相声联欢
+http://ott.mobaibox.com/PLTV/3/224/3221228717/index.m3u8
+#EXTINF:-1 tvg-name="相声联欢" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/相声联欢.png" group-title="🏷分门别类",相声联欢
+http://ott.mobaibox.com/PLTV/4/224/3221228717/index.m3u8
+#EXTINF:-1 tvg-name="军旅剧场" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/军旅剧场.png" group-title="🏷分门别类",军旅剧场
+http://ott.mobaibox.com/PLTV/4/224/3221228693/index.m3u8
+#EXTINF:-1 tvg-name="热门综艺" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/热门综艺.png" group-title="🏷分门别类",热门综艺
+http://ott.mobaibox.com/PLTV/3/224/3221228591/index.m3u8
 #EXTINF:-1 tvg-name="天元围棋" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/天元围棋.png" group-title="🇨🇳其他频道",天元围棋
 http://ott.mobaibox.com/PLTV/3/224/3221228513/index.m3u8
 #EXTINF:-1 tvg-name="天元围棋" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/天元围棋.png" group-title="🇨🇳其他频道",天元围棋
