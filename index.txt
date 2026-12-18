@@ -96,7 +96,8 @@ CHC家庭影院,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcjt
 CHC影迷电影,http://38.75.136.137:98/gslb/dsdqpub/chchd.m3u8?auth=testpub
 CHC动作电影,http://198.204.228.26/live/chcdz.m3u8
 CHC家庭影院,http://107.150.60.122/live/chcjt.m3u8
-黑莓电影,http://[2409:8087:2001:20:2800:0:df6e:eb09]:80/wh7f454c46tw1557681271_-1627945614/ott.mobaibox.com/PLTV/3/224/3221227520/index.m3u8
+黑莓电影,http://ott.mobaibox.com/PLTV/3/224/3221227520/index.m3u8
+黑莓电影,http://ott.mobaibox.com/PLTV/4/224/3221227520/index.m3u8
 
 
 🇨🇳卫视频道,#genre#
@@ -236,8 +237,8 @@ CHC家庭影院,http://107.150.60.122/live/chcjt.m3u8
 
 
 🇨🇳超高清,#genre#
-真4K,http://ott.mobaibox.com/PLTV/3/224/3221228141/index.m3u8
-真4K,http://ott.mobaibox.com/PLTV/4/224/3221228141/index.m3u8
+4K修复,http://ott.mobaibox.com/PLTV/3/224/3221228141/index.m3u8
+4K修复,http://ott.mobaibox.com/PLTV/4/224/3221228141/index.m3u8
 CCTV1,http://ott.mobaibox.com/PLTV/3/224/3221228581/index.m3u8
 CCTV1,http://ott.mobaibox.com/PLTV/4/224/3221228732/index.m3u8
 CCTV3,http://ott.mobaibox.com/PLTV/3/224/3221228499/index.m3u8
@@ -360,10 +361,11 @@ CCTV8K,http://ott.mobaibox.com/PLTV/4/224/3221228165/index.m3u8
 东海综合,http://ott.mobaibox.com/PLTV/4/224/3221227792/index.m3u8
 东海文娱,http://ott.mobaibox.com/PLTV/3/224/3221227739/index.m3u8
 东海文娱,http://ott.mobaibox.com/PLTV/4/224/3221227739/index.m3u8
+沛县新闻综合,http://ott.mobaibox.com/PLTV/4/224/3221227678/index.m3u8
 沛县新闻综合,http://ott.mobaibox.com/PLTV/3/224/3221229014/index.m3u8
 沛县新闻综合,http://ott.mobaibox.com/PLTV/4/224/3221227678/index.m3u8
-沛县经济生活,http://ott.mobaibox.com/PLTV/3/224/3221229079/index.m3u8
 沛县经济生活,http://ott.mobaibox.com/PLTV/4/224/3221227611/index.m3u8
+沛县经济生活,http://ott.mobaibox.com/PLTV/3/224/3221229079/index.m3u8
 沛县文艺影视,http://ott.mobaibox.com/PLTV/3/224/3221227681/index.m3u8
 沛县文艺影视,http://ott.mobaibox.com/PLTV/4/224/3221227681/index.m3u8
 贾汪新闻,http://ott.mobaibox.com/PLTV/3/224/3221229017/index.m3u8
@@ -408,9 +410,9 @@ NEWTV金牌综艺,http://ott.mobaibox.com/PLTV/4/224/3221227541/index.m3u8
 NEWTV惊悚悬疑,http://ott.mobaibox.com/PLTV/3/224/3221227536/index.m3u8
 NEWTV惊悚悬疑,http://ott.mobaibox.com/PLTV/4/224/3221227536/index.m3u8
 NEWTV精品大剧,http://ott.mobaibox.com/PLTV/3/224/3221227618/index.m3u8
-NEWTV精品记录,http://ott.mobaibox.com/PLTV/4/224/3221227547/index.m3u8
+NEWTV精品大剧,http://ott.mobaibox.com/PLTV/4/224/3221227618/index.m3u8
+NEWTV精品纪录,http://ott.mobaibox.com/PLTV/4/224/3221227547/index.m3u8
 NEWTV精品纪录,http://ott.mobaibox.com/PLTV/3/224/3221227547/index.m3u8
-NEWTV精品剧场,http://ott.mobaibox.com/PLTV/4/224/3221227618/index.m3u8
 NEWTV精品萌宠,http://ott.mobaibox.com/PLTV/3/224/3221228430/index.m3u8
 NEWTV精品萌宠,http://ott.mobaibox.com/PLTV/4/224/3221228430/index.m3u8
 NEWTV精品体育,http://ott.mobaibox.com/PLTV/3/224/3221227615/index.m3u8
@@ -430,12 +432,6 @@ NEWTV炫舞未来,http://ott.mobaibox.com/PLTV/3/224/3221227475/index.m3u8
 NEWTV炫舞未来,http://ott.mobaibox.com/PLTV/4/224/3221227475/index.m3u8
 NEWTV怡伴健康,http://ott.mobaibox.com/PLTV/3/224/3221227612/index.m3u8
 NEWTV中国功夫,http://ott.mobaibox.com/PLTV/4/224/3221227530/index.m3u8
-金牌综艺,http://ott.mobaibox.com/PLTV/3/224/3221228717/index.m3u8
-金牌综艺,http://ott.mobaibox.com/PLTV/4/224/3221228717/index.m3u8
-军旅剧场,http://ott.mobaibox.com/PLTV/4/224/3221228693/index.m3u8
-热门综艺,http://ott.mobaibox.com/PLTV/3/224/3221228591/index.m3u8
-探索纪录,http://ott.mobaibox.com/PLTV/3/224/3221228588/index.m3u8
-探索纪录,http://ott.mobaibox.com/PLTV/4/224/3221228588/index.m3u8
 
 睛彩广场舞,http://ott.mobaibox.com/PLTV/3/224/3221228231/index.m3u8
 睛彩广场舞,http://ott.mobaibox.com/PLTV/3/224/3221228818/index.m3u8
@@ -454,7 +450,7 @@ NEWTV中国功夫,http://ott.mobaibox.com/PLTV/4/224/3221227530/index.m3u8
 🇨🇳其他频道,#genre#
 北京纪实科教,http://ott.mobaibox.com/PLTV/3/224/3221227699/index.m3u8
 北京纪实科教,http://ott.mobaibox.com/PLTV/4/224/3221227699/index.m3u8
-北京KAKU少儿,http://ott.mobaibox.com/PLTV/3/224/3221228928/index.m3u8
+北京卡酷少儿,http://ott.mobaibox.com/PLTV/3/224/3221228928/index.m3u8
 重庆汽摩,http://ott.mobaibox.com/PLTV/3/224/3221228701/index.m3u8
 优漫卡通,http://ott.mobaibox.com/PLTV/3/224/3221227577/index.m3u8
 嘉佳卡通,http://ott.mobaibox.com/PLTV/3/224/3221227598/index.m3u8
@@ -504,6 +500,12 @@ KEEP健身,http://ott.mobaibox.com/PLTV/3/224/3221228454/index.m3u8
 健康生活,http://ott.mobaibox.com/PLTV/4/224/3221228706/index.m3u8
 梨园荟萃,http://ott.mobaibox.com/PLTV/3/224/3221228673/index.m3u8
 梨园荟萃,http://ott.mobaibox.com/PLTV/4/224/3221228673/index.m3u8
+相声联欢,http://ott.mobaibox.com/PLTV/3/224/3221228717/index.m3u8
+相声联欢,http://ott.mobaibox.com/PLTV/4/224/3221228717/index.m3u8
+军旅剧场,http://ott.mobaibox.com/PLTV/4/224/3221228693/index.m3u8
+热门综艺,http://ott.mobaibox.com/PLTV/3/224/3221228591/index.m3u8
+探索纪录,http://ott.mobaibox.com/PLTV/3/224/3221228588/index.m3u8
+探索纪录,http://ott.mobaibox.com/PLTV/4/224/3221228588/index.m3u8
 天元围棋,http://ott.mobaibox.com/PLTV/3/224/3221228513/index.m3u8
 天元围棋,http://ott.mobaibox.com/PLTV/4/224/3221228513/index.m3u8
 书画,http://ott.mobaibox.com/PLTV/3/224/3221228574/index.m3u8
@@ -662,6 +664,74 @@ QQ音乐,http://ott.mobaibox.com/PLTV/4/224/3221228641/index.m3u8
 KTV热歌,http://ott.mobaibox.com/PLTV/3/224/3221228815/index.m3u8
 KTV热歌,http://ott.mobaibox.com/PLTV/4/224/3221228815/index.m3u8
 广场舞,http://ott.mobaibox.com/PLTV/4/224/3221228635/index.m3u8
+英雄泪,https://mpimg.cn/down.php/3271ae4c976dcf3e17f5de5d4cf154fe.mp4
+英雄泪,http://52pan.top:81/api/v3/file/get/145346/%E8%8B%B1%E9%9B%84%E6%B3%AA.mp4?sign=Fs_nQ4r-Vf5y2HuhAa2gN4jS3R71n-cKYVlXMumKiLw%3D%3A0
+一个多情又无情的人,https://mpimg.cn/down.php/8a45062175c4af8e5a5cab8db040f0d8.mp4
+找一个字代替,https://mpimg.cn/down.php/9c7d313cfdc888b0d4428361f6761434.mp4
+找一个字代替,http://52pan.top:81/api/v3/file/get/145347/%E6%89%BE%E4%B8%80%E4%B8%AA%E5%AD%97%E4%BB%A3%E6%9B%BF.mp4?sign=fLmE3gJ3n0O1yMbdsUUboUTfij6ixdS-3vsBRFdBx6U%3D%3A0
+傻得很箫洒,https://mpimg.cn/down.php/b3ee7deb3a780ce497caeecd0edf6da2.mp4
+傻得很箫洒,http://52pan.top:81/api/v3/file/get/145344/%E5%82%BB%E5%BE%97%E5%BE%88%E7%AE%AB%E6%B4%92.mp4?sign=uJyZBiD6hykCbe42HbCGeVdDlxquAAMLYaV_1wr4cS4%3D%3A0
+不要离开我,https://mpimg.cn/down.php/e8b659180a39b955f8055d5eb3a70013.mp4
+不要离开我,http://52pan.top:81/api/v3/file/get/145329/%E4%B8%8D%E8%A6%81%E7%A6%BB%E5%BC%80%E6%88%91.mp4?sign=Di0kiVlzdtP-ePwH5hBj3oqIwojjNOsLbgh3zfq9AoQ%3D%3A0
+此情一直在心间,https://mpimg.cn/down.php/f0910b31d487e34544b3069b2d1667c2.mp4
+此情一直在心间,http://52pan.top:81/api/v3/file/get/145332/%E6%AD%A4%E6%83%85%E4%B8%80%E7%9B%B4%E5%9C%A8%E5%BF%83%E9%97%B4.mp4?sign=Sr5VySPoV-TfKowr019BGn4kZJahGIBpOj7jtbkMkvw%3D%3A0
+放不下想又怕,https://mpimg.cn/down.php/5ecc62d9da35a0d1b0748f13cd4ae962.mp4
+放不下想又怕,http://52pan.top:81/api/v3/file/get/145335/%E6%94%BE%E4%B8%8D%E4%B8%8B%E6%83%B3%E5%8F%88%E6%80%95.mp4?sign=ac-kUp8FXP6zJQDklrJamPyAouKttHusrrlpuxJMx9s%3D%3A0
+如果爱还在,https://mpimg.cn/down.php/a73da3aba6a127ae83fde8cc8ff09d32.mp4
+如果爱还在,http://52pan.top:81/api/v3/file/get/145338/%E5%A6%82%E6%9E%9C%E7%88%B1%E8%BF%98%E5%9C%A8.mp4?sign=SC9V3RsWyRmDV8uFP916IBiajFXutKQOflQnaQQuCw8%3D%3A0
+夜夜夜漫长,https://mpimg.cn/down.php/34af9ecd4f3b08e979e1a3eb0cf49244.mp4
+夜夜夜漫长,http://52pan.top:81/api/v3/file/get/145345/%E5%A4%9C%E5%A4%9C%E5%A4%9C%E6%BC%AB%E9%95%BF.mp4?sign=bG9aAK4PEk6RNfIICCGM6BxKFQbcLoIiU5c8snzEUW8%3D%3A0
+完成,https://mpimg.cn/down.php/833cad1504be674d27c3a38059c38138.mp4
+完成,http://52pan.top:81/api/v3/file/get/145341/%E5%AE%8C%E6%88%90.mp4?sign=KnNdsfpcX8FQuNFWZhDh5o-baKbhdtPzmf8pdkShXxU%3D%3A0
+伤心的酒吧,https://mpimg.cn/down.php/6fadb5285d3a4fb9b30b0a7fc4726403.mp4
+三月里的小雨,https://mpimg.cn/down.php/37cd30e7101c483d1a41820562cda618.mp4
+思念绕指尖,https://mpimg.cn/down.php/ffcc981e93a4ae1b2a8022f2c7b43106.mp4
+思念绕指尖,http://52pan.top:81/api/v3/file/get/173550/%E6%80%9D%E5%BF%B5%E7%BB%95%E6%8C%87%E5%B0%96.mp4?sign=1rQBAzZ-pr1vmU7hTaXbgVGovFmXe0IoUZcJIvkyzWg%3D%3A0
+21年DJ爆红网络洗脑神曲,https://vdse.bdstatic.com//bf4bb1d82b2eb17681c49e745dc2da21.mp4
+劲爆DJ串烧,https://vdse.bdstatic.com//01b1f78bb5b009d36ce3f5051e7383c1.mp4
+车载DJ《今夜为你醉...》,https://vdse.bdstatic.com//b68123a666cce39e7413da912e3675a3.mp4
+DJ情歌6首,https://vdse.bdstatic.com//c9e449d2db0a3fa5f6a8afafbc43fbdc.mp4
+抖音热歌《大风吹+夜夜夜漫长》,https://vdse.bdstatic.com//13da18e12728e9d7849f6589a3070b4c.mp4
+2021年最好听的DJ串烧,https://vdse.bdstatic.com//cd396057d1fbcb12f0600d38a16effbc.mp4
+2021年最火伤感音乐,https://vdse.bdstatic.com//6d39df48360bdb12f73800397c4a6c02.mp4
+2021年网络火爆伤感情歌6首,https://vdse.bdstatic.com//80e0473f97055cec1c9c76c1c7e5498a.mp4
+2021热门伤感DJ,https://vdse.bdstatic.com//06b4e9b185b843e694e4d20e9b0a0aac.mp4
+几首比较火的DJ情歌,https://vdse.bdstatic.com//4d7e8fe409b2ba9e08b179de8e146fa3.mp4
+《爱难求情难断…》,https://vdse.bdstatic.com//0c8ed110c5522e9bd31752ecb999b1ab.mp4
+车载DJ舞曲《大风吹》《浪子闲话》《玛尼情歌》《沙漠骆驼》,https://vdse.bdstatic.com//7002925e04c4c451cfa8aafc9b4190c7.mp4
+《拈花一笑》《对面的小姐姐》《想你了小哥哥》《一朵情花开》,https://vdse.bdstatic.com//7cfaf27a4db89583e069a40fbc2ed84b.mp4
+网络金曲《拈花一笑》《陪你千山万水》《对面小姐姐》,https://vdse.bdstatic.com//c2deba4d320384736569e542ac531aff.mp4
+情歌DJ《拈花一笑》《对面的小姐姐》《酒醉的蝴蝶》,https://vdse.bdstatic.com//4eece717c6cc2fb9086a59a13ce30623.mp4
+情歌皇后林翠萍《相见不如不见》,https://vdse.bdstatic.com//1f65ad884619a069c68572f1ac9e2b0e.mp4
+林翠萍《负心的你》,https://vdse.bdstatic.com//16425f9f93e382e23bcde71f8ed85a4c.mp4
+林翠萍经典老歌《相会在梦里》,https://vdse.bdstatic.com//00fb72cd0b27bec6d9c0cd915874b50e.mp4
+林翠萍经典情歌《相思豆》,https://vdse.bdstatic.com//986498bb0ccd2114ba1274df22fae332.mp4
+精选韩宝仪经典歌曲10首,https://vdse.bdstatic.com//42d5ac65a9070eeab2513bf6bc65ea4d.mp4
+模特DJ,http://gcw.bdcdn.shoujiduoduo.com/201805/0247-477.mp4
+龙飘飘《我没醉》,https://vdse.bdstatic.com//3d48e45e47836cd75c202ec957260837.mp4
+龙飘飘《往事》,https://vdse.bdstatic.com//a28e362e15fa8c361219944bfb59b596.mp4
+龙飘飘《歌声恋情》,https://vdse.bdstatic.com//552f15ac34dc97bdb3cc7725cd0a0aa4.mp4
+美酒加咖啡龙飘飘,https://vdse.bdstatic.com//816c73543ede254586a625cacc67ea0f.mp4
+刀郎经典歌曲精选,https://vdse.bdstatic.com//4fcca19a19aa4974230c5ee70ab5fa55.mp4
+5首伤感情歌DJ,https://vdse.bdstatic.com//a34f76474b9bdfca8c487761861fb603.mp4
+几首绝美情歌DJ精选,https://vdse.bdstatic.com//c5c64b60c9fdfbdfa3e959bb1d56c4b0.mp4
+《天路》《驼铃》《鸿雁》《九儿》《绒花》《小芳》,https://vdse.bdstatic.com//e4b7325ebf3010673a51a24f948a8a97.mp4
+《驼铃》《卓玛》《天边》《鸿雁》《天路》草原歌曲,https://vdse.bdstatic.com//f8f4740a4ca7ff31c3a2d8386fc14598.mp4
+毛宁《涛声依旧》《晚秋》《心雨》《春风吻上我的脸》《大中国》,https://vdse.bdstatic.com//21736d388636d7648510b2a36fc7cbfd.mp4
+山歌《阿里山的姑娘》《康定情歌》《山路十八弯》《敖包相会》,https://vdse.bdstatic.com//ae82f5b93166f47d85ff12124a021323.mp4
+《涛声依旧》《雾里看花》《窗外》《心雨》《听心》《晚秋》《母亲》,https://vdse.bdstatic.com//db8ba0fda2aad9cb15aa32887a160f06.mp4
+《窗外》《同桌的你》《心太软》《心雨》《小芳》,https://vdse.bdstatic.com//97183ae857df5213fcfaf0fabc18efc3.mp4
+张也《望星空/为了谁/人间第一情/红梅赞/高天上流云》,https://vdse.bdstatic.com//038c6250208e42b9427a885e0370e1a2.mp4
+降央卓玛：这几首歌曲太动听,https://vdse.bdstatic.com//0ce1279c88ff9ab48f48d4e86860cd46.mp4
+【老歌DJ版】《精选8首》,https://vdse.bdstatic.com//525174705415c8773bd465ce4b88b18d.mp4
+2021一夜火爆几首DJ舞曲,https://vdse.bdstatic.com//1fc9fd16e02ca272bb81666b85bf4135.mp4
+2021《精选5首酒吧DJ舞曲》,https://vdse.bdstatic.com//0e59c29ddbc68ed60dce8a6f4631c1f1.mp4
+2021火爆女生版伤感DJ情歌,https://vdse.bdstatic.com//8fe197e92568201d4899dfd3d94585a7.mp4
+让人陶醉的几首DJ舞曲,https://vdse.bdstatic.com//0f464b2beaf5887f90ac36b68fcd342f.mp4
+粤语和华语经典歌曲【完整版】,https://vdse.bdstatic.com//2922763f303705ef65c46689578439ea.mp4
+车震一小时,http://gcw.bdcdn.shoujiduoduo.com/201805/0748-641.mp4
+车载DJ视频6,https://vdse.bdstatic.com//7e9d2da860d4ac39c0ea86502360d6fe
+
 
 
 
