@@ -895,9 +895,9 @@ http://ott.mobaibox.com/PLTV/3/224/3221228592/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228695/index.m3u8
 #EXTINF:-1 tvg-name="科幻世界" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/科幻世界.png" group-title="🇨🇳其他频道",科幻世界
 http://ott.mobaibox.com/PLTV/3/224/3221228740/index.m3u8
-#EXTINF:-1 tvg-name="探索纪录" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/探索纪录.png" group-title="🏷分门别类",探索纪录
+#EXTINF:-1 tvg-name="探索频道" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/探索频道.png" group-title="🏷分门别类",探索频道
 http://ott.mobaibox.com/PLTV/3/224/3221228588/index.m3u8
-#EXTINF:-1 tvg-name="探索纪录" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/探索纪录.png" group-title="🏷分门别类",探索纪录
+#EXTINF:-1 tvg-name="探索频道" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/探索频道.png" group-title="🏷分门别类",探索频道
 http://ott.mobaibox.com/PLTV/4/224/3221228588/index.m3u8
 #EXTINF:-1 tvg-name="纪录片" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/纪录片.png" group-title="🇨🇳其他频道",纪录片
 http://ott.mobaibox.com/PLTV/4/224/3221228723/index.m3u8
