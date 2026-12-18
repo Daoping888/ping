@@ -504,8 +504,8 @@ KEEP健身,http://ott.mobaibox.com/PLTV/3/224/3221228454/index.m3u8
 相声联欢,http://ott.mobaibox.com/PLTV/4/224/3221228717/index.m3u8
 军旅剧场,http://ott.mobaibox.com/PLTV/4/224/3221228693/index.m3u8
 热门综艺,http://ott.mobaibox.com/PLTV/3/224/3221228591/index.m3u8
-探索纪录,http://ott.mobaibox.com/PLTV/3/224/3221228588/index.m3u8
-探索纪录,http://ott.mobaibox.com/PLTV/4/224/3221228588/index.m3u8
+探索频道,http://ott.mobaibox.com/PLTV/3/224/3221228588/index.m3u8
+探索频道,http://ott.mobaibox.com/PLTV/4/224/3221228588/index.m3u8
 天元围棋,http://ott.mobaibox.com/PLTV/3/224/3221228513/index.m3u8
 天元围棋,http://ott.mobaibox.com/PLTV/4/224/3221228513/index.m3u8
 书画,http://ott.mobaibox.com/PLTV/3/224/3221228574/index.m3u8
