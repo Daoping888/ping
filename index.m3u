@@ -1207,9 +1207,9 @@ http://ott.mobaibox.com/PLTV/3/224/3221227905/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228444/index.m3u8
 #EXTINF:-1 tvg-name="咪咕音乐" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/咪咕音乐.png" group-title="👯音乐舞蹈",咪咕音乐
 http://ott.mobaibox.com/PLTV/4/224/3221228444/index.m3u8
-#EXTINF:-1 tvg-name="咪咕音乐2" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/咪咕音乐2.png" group-title="👯音乐舞蹈",咪咕音乐2
+#EXTINF:-1 tvg-name="咪咕音乐2" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/咪咕音乐.png" group-title="👯音乐舞蹈",咪咕音乐2
 http://ott.mobaibox.com/PLTV/3/224/3221228794/index.m3u8
-#EXTINF:-1 tvg-name="咪咕音乐2" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/咪咕音乐2.png" group-title="👯音乐舞蹈",咪咕音乐2
+#EXTINF:-1 tvg-name="咪咕音乐2" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/咪咕音乐.png" group-title="👯音乐舞蹈",咪咕音乐2
 http://ott.mobaibox.com/PLTV/4/224/3221228794/index.m3u8
 #EXTINF:-1 tvg-name="QQ音乐" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/QQ音乐.png" group-title="👯音乐舞蹈",QQ音乐
 http://ott.mobaibox.com/PLTV/3/224/3221228641/index.m3u8
