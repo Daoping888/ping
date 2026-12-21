@@ -439,6 +439,8 @@ https://radio.0472.org/?id=422
 http://ott.mobaibox.com/PLTV/3/224/3221228141/index.m3u8
 #EXTINF:-1 tvg-name="4K修复" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/4K修复.png" group-title="🇨🇳超高清",4K修复
 http://ott.mobaibox.com/PLTV/4/224/3221228141/index.m3u8
+#EXTINF:-1 tvg-name="科幻世界" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/科幻世界.png" group-title="🇨🇳超高清",科幻世界
+http://ott.mobaibox.com/PLTV/3/224/3221228740/index.m3u8
 #EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/CCTV1.png" group-title="🇨🇳超高清",CCTV1
 http://ott.mobaibox.com/PLTV/3/224/3221228581/index.m3u8
 #EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/CCTV1.png" group-title="🇨🇳超高清",CCTV1
@@ -485,7 +487,7 @@ http://ott.mobaibox.com/PLTV/3/224/3221228835/index.m3u8
 http://ott.mobaibox.com/PLTV/4/224/3221228835/index.m3u8
 #EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/四川卫视.png" group-title="🇨🇳超高清",四川卫视
 http://ott.mobaibox.com/PLTV/3/224/3221228877/index.m3u8
-#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/北京卫视.png" group-title="🇨🇳超高清",北京卫视
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/北京卫视4K.png" group-title="🇨🇳超高清",北京卫视
 http://ott.mobaibox.com/PLTV/4/224/3221228817/index.m3u8
 #EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/东方卫视.png" group-title="🇨🇳超高清",东方卫视
 http://ott.mobaibox.com/PLTV/3/224/3221228956/index.m3u8
@@ -897,8 +899,6 @@ http://ott.mobaibox.com/PLTV/4/224/3221228592/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228592/index.m3u8
 #EXTINF:-1 tvg-name="环球奇观" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/环球奇观.png" group-title="🇨🇳其他频道",环球奇观
 http://ott.mobaibox.com/PLTV/3/224/3221228695/index.m3u8
-#EXTINF:-1 tvg-name="科幻世界" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/科幻世界.png" group-title="🇨🇳其他频道",科幻世界
-http://ott.mobaibox.com/PLTV/3/224/3221228740/index.m3u8
 #EXTINF:-1 tvg-name="探索频道" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/探索频道.png" group-title="🇨🇳其他频道",探索频道
 http://ott.mobaibox.com/PLTV/3/224/3221228588/index.m3u8
 #EXTINF:-1 tvg-name="探索频道" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/探索频道.png" group-title="🇨🇳其他频道",探索频道
