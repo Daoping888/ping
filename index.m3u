@@ -1367,16 +1367,8 @@ http://ott.mobaibox.com/PLTV/3/224/3221228714/index.m3u8
 http://ott.mobaibox.com/PLTV/4/224/3221228685/index.m3u8
 #EXTINF:-1 tvg-name="高分电影" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/电影.png" group-title="🎞️影视剧集",高分电影
 http://ott.mobaibox.com/PLTV/3/224/3221228644/index.m3u8
-#EXTINF:-1 tvg-name="电影轮播" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/电影.png" group-title="🎞️影视剧集",电影轮播
-http://ott.mobaibox.com/PLTV/4/224/3221228797/index.m3u8
-#EXTINF:-1 tvg-name="电影1" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/电影.png" group-title="🎞️影视剧集",电影1
+#EXTINF:-1 tvg-name="高分电影" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/电影.png" group-title="🎞️影视剧集",高分电影
 http://ott.mobaibox.com/PLTV/4/224/3221228644/index.m3u8
-#EXTINF:-1 tvg-name="电影2" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/电影.png" group-title="🎞️影视剧集",电影2
-http://ott.mobaibox.com/PLTV/4/224/3221228699/index.m3u8
-#EXTINF:-1 tvg-name="电影3" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/电影.png" group-title="🎞️影视剧集",电影3
-http://ott.mobaibox.com/PLTV/4/224/3221228621/index.m3u8
-#EXTINF:-1 tvg-name="电影4" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/电影.png" group-title="🎞️影视剧集",电影4
-http://ott.mobaibox.com/PLTV/4/224/3221228676/index.m3u8
 #EXTINF:-1 tvg-name="正阳门下" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/正阳门下.png" group-title="🎞️影视剧集",正阳门下
 https://lunbo.ottiptv.cc/yy/1354931580
 #EXTINF:-1 tvg-name="情满四合院" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/情满四合院.png" group-title="🎞️影视剧集",情满四合院
@@ -1455,6 +1447,8 @@ http://ott.mobaibox.com/PLTV/3/224/3221228809/index.m3u8
 http://ott.mobaibox.com/PLTV/4/224/3221228809/index.m3u8
 #EXTINF:-1 tvg-name="漫长的季节" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/漫长的季节.png" group-title="🎞️影视剧集",漫长的季节
 http://ott.mobaibox.com/PLTV/3/224/3221228621/index.m3u8
+#EXTINF:-1 tvg-name="漫长的季节" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/漫长的季节.png" group-title="🎞️影视剧集",漫长的季节
+http://ott.mobaibox.com/PLTV/4/224/3221228621/index.m3u8
 #EXTINF:-1 tvg-name="梦中的那片海" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/梦中的那片海.png" group-title="🎞️影视剧集",梦中的那片海
 http://ott.mobaibox.com/PLTV/3/224/3221228607/index.m3u8
 #EXTINF:-1 tvg-name="梦中的那片海" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/梦中的那片海.png" group-title="🎞️影视剧集",梦中的那片海
@@ -1509,6 +1503,12 @@ http://ott.mobaibox.com/PLTV/4/224/3221228609/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228441/index.m3u8
 #EXTINF:-1 tvg-name="新白娘子传奇" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/新白娘子传奇.png" group-title="🎞️影视剧集",新白娘子传奇
 http://ott.mobaibox.com/PLTV/4/224/3221228441/index.m3u8
+#EXTINF:-1 tvg-name="义道" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/义道.png" group-title="🎞️影视剧集",义道
+http://ott.mobaibox.com/PLTV/4/224/3221228699/index.m3u8
+#EXTINF:-1 tvg-name="父辈的荣耀" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/父辈的荣耀.png" group-title="🎞️影视剧集",父辈的荣耀
+http://ott.mobaibox.com/PLTV/4/224/3221228676/index.m3u8
+#EXTINF:-1 tvg-name="半城明媚半城雨" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/半城明媚半城雨.png" group-title="🎞️影视剧集",半城明媚半城雨
+http://ott.mobaibox.com/PLTV/4/224/3221228797/index.m3u8
 #EXTINF:-1 tvg-name="电视剧" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/电视剧.png" group-title="🎞️影视剧集",电视剧
 http://ott.mobaibox.com/PLTV/4/224/3221228697/index.m3u8
 #EXTINF:-1 tvg-name="电视剧1" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/电视剧.png" group-title="🎞️影视剧集",电视剧1
@@ -1525,11 +1525,6 @@ http://ott.mobaibox.com/PLTV/4/224/3221228702/index.m3u8
 http://ott.mobaibox.com/PLTV/4/224/3221228705/index.m3u8
 #EXTINF:-1 tvg-name="电视剧20" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/电视剧.png" group-title="🎞️影视剧集",电视剧20
 http://ott.mobaibox.com/PLTV/4/224/3221228782/index.m3u8
-
-
-
-
-
 #EXTINF:-1 tvg-name="请回答1988" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/请回答1988.png" group-title="🎞️影视剧集",请回答1988
 http://ott.mobaibox.com/PLTV/3/224/3221228669/index.m3u8
 #EXTINF:-1 tvg-name="邪恶与疯狂" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/邪恶与疯狂.png" group-title="🎞️影视剧集",邪恶与疯狂
@@ -1538,15 +1533,15 @@ http://ott.mobaibox.com/PLTV/3/224/3221228663/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228776/index.m3u8
 #EXTINF:-1 tvg-name="太阳的后裔" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/太阳的后裔.png" group-title="🎞️影视剧集",太阳的后裔
 http://ott.mobaibox.com/PLTV/3/224/3221228666/index.m3u8
-#EXTINF:-1 tvg-name="韩剧剧场1" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/韩剧剧场1.png" group-title="🎞️影视剧集",韩剧剧场1
+#EXTINF:-1 tvg-name="韩剧剧场1" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/韩剧剧场.png" group-title="🎞️影视剧集",韩剧剧场1
 http://ott.mobaibox.com/PLTV/4/224/3221228663/index.m3u8
-#EXTINF:-1 tvg-name="韩剧剧场2" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/韩剧剧场2.png" group-title="🎞️影视剧集",韩剧剧场2
+#EXTINF:-1 tvg-name="韩剧剧场2" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/韩剧剧场.png" group-title="🎞️影视剧集",韩剧剧场2
 http://ott.mobaibox.com/PLTV/4/224/3221228666/index.m3u8
-#EXTINF:-1 tvg-name="韩剧剧场3" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/韩剧剧场3.png" group-title="🎞️影视剧集",韩剧剧场3
+#EXTINF:-1 tvg-name="韩剧剧场3" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/韩剧剧场.png" group-title="🎞️影视剧集",韩剧剧场3
 http://ott.mobaibox.com/PLTV/4/224/3221228669/index.m3u8
-#EXTINF:-1 tvg-name="韩剧剧场4" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/韩剧剧场4.png" group-title="🎞️影视剧集",韩剧剧场4
+#EXTINF:-1 tvg-name="韩剧剧场4" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/韩剧剧场.png" group-title="🎞️影视剧集",韩剧剧场4
 http://ott.mobaibox.com/PLTV/4/224/3221228681/index.m3u8
-#EXTINF:-1 tvg-name="韩剧剧场5" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/韩剧剧场5.png" group-title="🎞️影视剧集",韩剧剧场5
+#EXTINF:-1 tvg-name="韩剧剧场5" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/韩剧剧场.png" group-title="🎞️影视剧集",韩剧剧场5
 http://ott.mobaibox.com/PLTV/4/224/3221228776/index.m3u8
 #EXTINF:-1 tvg-name="LIVE南京·南京南站" tvg-logo="https://gh-proxy.org/https://github.com/Daoping888/ping/blob/main/tv/LIVE南京·南京南站.png" group-title="🔭实时监控",LIVE南京·南京南站
 http://ott.mobaibox.com/PLTV/4/224/3221228715/index.m3u8
