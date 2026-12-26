@@ -851,5 +851,10 @@ LIVE南京·音乐台,http://ott.mobaibox.com/PLTV/3/224/3221228753/index.m3u8
 LIVE南京·阅江楼,http://ott.mobaibox.com/PLTV/3/224/3221228902/index.m3u8
 LIVE南京·紫峰眺望3,http://ott.mobaibox.com/PLTV/3/224/3221228905/index.m3u8
 南京玄武湖景区,http://ott.mobaibox.com/PLTV/3/224/3221229053/index.m3u8
-
-
+LIVE南京·五马渡,https://nklive1.nbs.cn/hls/019fe26e-5595-4330-a3be-df72d5e01e6b/index.m3u8
+LIVE南京·五台山体育馆,https://nklive2.nbs.cn/hls/509207c4-e2b1-43f0-b8f0-f04d0f584ed8/index.m3u8
+LIVE南京·鼓楼广场,https://nklive2.nbs.cn/hls/82df63bc-e231-4b84-a277-30f603dd44ca/index.m3u8
+LIVE南京·石臼湖,https://nklive1.nbs.cn/hls/2a317dc5-f482-48ce-8bad-20a0b33926a3/index.m3u8
+LIVE南京·主城全景,https://nklive2.nbs.cn/hls/aff6d607-073a-4b4b-ab42-2f65f2b9ac4c/index.m3u8
+LIVE南京·新庄立交,https://nklive2.nbs.cn/hls/e75a4b63-c05f-49c1-9d53-9c24c09107de/index.m3u8
+LIVE南京·南京眼,https://nklive2.nbs.cn/hls/2496cb32-fa2a-469b-bfd7-2d1991d671d5/index.m3u8
